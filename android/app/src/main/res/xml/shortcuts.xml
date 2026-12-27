@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="open_calendar"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_calendar"
+        android:shortcutShortLabel="@string/shortcut_calendar_short"
+        android:shortcutLongLabel="@string/shortcut_calendar_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.phd.jotlook"
+            android:targetClass="com.phd.jotlook.MainActivity"
+            android:data="jotlook://open/calendar" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="open_recap"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_recap"
+        android:shortcutShortLabel="@string/shortcut_recap_short"
+        android:shortcutLongLabel="@string/shortcut_recap_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.phd.jotlook"
+            android:targetClass="com.phd.jotlook.MainActivity"
+            android:data="jotlook://open/recap" />
+    </shortcut>
+</shortcuts>

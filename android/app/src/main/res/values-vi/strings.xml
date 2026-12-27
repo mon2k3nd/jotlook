@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_today_name">Jotlook Hôm nay</string>
+    <string name="widget_month_name">Lịch Tháng Jotlook</string>
+    <string name="shortcut_calendar_short">Lịch ký ức</string>
+    <string name="shortcut_calendar_long">Mở Lịch ký ức Jotlook</string>
+    <string name="shortcut_recap_short">Bảng Màu 365</string>
+    <string name="shortcut_recap_long">Mở Bảng Màu &amp; Recap Studio</string>
+    <string name="qs_tile_jotlook">Chụp Jotlook</string>
+</resources>

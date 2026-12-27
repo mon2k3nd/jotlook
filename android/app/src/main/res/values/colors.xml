@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#08090D</color>
+    <color name="jotlook_obsidian_bg">#121314</color>
+    <color name="jotlook_sky_morning_bg">#F8F8F6</color>
+    <color name="jotlook_moonlight_bg">#121314</color>
+    <color name="jotlook_widget_text">#1D1E1E</color>
+</resources>

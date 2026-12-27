@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
+  <defs>
+    <radialGradient id="aBg" cx="24%" cy="16%" r="96%">
+      <stop offset="0%" stop-color="#201D2D"/>
+      <stop offset="56%" stop-color="#0E0E15"/>
+      <stop offset="100%" stop-color="#060609"/>
+    </radialGradient>
+    <radialGradient id="aAurora" cx="62%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="#FF7A52" stop-opacity="0.72"/>
+      <stop offset="44%" stop-color="#C9487A" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0E0E15" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aGlassMain" cx="30%" cy="26%" r="74%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.54"/>
+      <stop offset="34%" stop-color="#FFE6D9" stop-opacity="0.22"/>
+      <stop offset="76%" stop-color="#FF8C6B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.44"/>
+    </radialGradient>
+    <linearGradient id="aRim" x1="14%" y1="10%" x2="86%" y2="92%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.94"/>
+      <stop offset="46%" stop-color="#FFD4C0" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#FF8262" stop-opacity="0.82"/>
+    </linearGradient>
+    <radialGradient id="aBubble" cx="32%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#FFF6F0"/>
+      <stop offset="42%" stop-color="#FF7450"/>
+      <stop offset="100%" stop-color="#D62E46"/>
+    </radialGradient>
+    <filter id="aGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <filter id="aSoftShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#aBg)"/>
+  <circle cx="274" cy="240" r="210" fill="url(#aAurora)"/>
+  <g filter="url(#aSoftShadow)">
+    <path fill="url(#aGlassMain)" stroke="url(#aRim)" stroke-width="9"
+      d="M222 145 C304 140 360 189 356 274 C352 356 300 412 218 408 C136 404 84 352 88 270 C92 192 144 150 222 145 Z"/>
+  </g>
+  <circle cx="222" cy="276" r="62" fill="#0B0B11" fill-opacity="0.62" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="5"/>
+  <circle cx="222" cy="276" r="25" fill="#FFF5EE" fill-opacity="0.94"/>
+  <ellipse cx="171" cy="205" rx="44" ry="20" transform="rotate(-32 171 205)" fill="#FFFFFF" fill-opacity="0.54"/>
+  <circle cx="376" cy="133" r="56" fill="#FF6445" fill-opacity="0.38" filter="url(#aGlow)"/>
+  <circle cx="376" cy="133" r="51" fill="url(#aBubble)" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="6"/>
+  <ellipse cx="360" cy="115" rx="15" ry="9" transform="rotate(-30 360 115)" fill="#FFFFFF" fill-opacity="0.82"/>
+</svg>

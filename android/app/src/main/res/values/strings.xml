@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_today_name">Jotlook Today</string>
+    <string name="widget_month_name">Jotlook Month Calendar</string>
+    <string name="shortcut_calendar_short">Journal</string>
+    <string name="shortcut_calendar_long">Open Jotlook Photo Journal</string>
+    <string name="shortcut_recap_short">Color 365</string>
+    <string name="shortcut_recap_long">Open Color Palette &amp; Recap Studio</string>
+    <string name="qs_tile_jotlook">Jotlook Capture</string>
+</resources>
